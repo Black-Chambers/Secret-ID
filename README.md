@@ -1,6 +1,8 @@
 # Secret-ID
 Identifying, recognizing, and finding secret information
 
+*Intetionally hiding secrets is [Steganography](..\Clear/Steganography.md)*
+
 Examples include using regex (Regular Expressions)
 
 Examples include:
@@ -8,7 +10,7 @@ Examples include:
 - passwords
 - API tokens
 - SSH keys
-- Master Lock combination
+- Master Lock combination (and other safes and combination locks)
 - GPS coordinates
 - Maidenhead grid squares
 - SSN
@@ -23,9 +25,9 @@ Examples include:
 - US Currency (notes) serial numbers
 - Musical notes (A-G)
 - 10-codes (e.g. 10-4)
-- QRZ, 73
+- QRZ, 73 [to do link]()
 - IP addresses v4, v6
-- Network port numbers (1-65535?)
+- Network port numbers (0-65535?)
 - MAC addresses
 - Disk Drive volune ID (4 hex dash 4 hex)
 - Bitlocker recovery key
