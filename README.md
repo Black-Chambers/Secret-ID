@@ -35,11 +35,14 @@ Examples include:
 - MIME
 - BASE64
 - ISO dates/time
+  - time/date strings in unix, windows
 - ISO countries
 - ISO keyboards
 - SWIFT and ABA routing codes
 - Credit Card numbers
 - Lot production codes (e.g. year, week number)
+- Serial numbers, model numbers of popular manufacturers
+- progamming numbers (int, long, little endian)
 
 -----
 
