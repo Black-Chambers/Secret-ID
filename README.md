@@ -43,6 +43,7 @@ Examples include:
 - Lot production codes (e.g. year, week number)
 - Serial numbers, model numbers of popular manufacturers
 - progamming numbers (int, long, little endian)
+- Event IDs, popular software error codes
 
 -----
 
